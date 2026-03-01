@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Jayasuriya | MBA Agribusiness Strategist & Sustainable Retail Researcher</title>
+    <meta name="description"
+        content="MBA Agribusiness Management candidate specializing in sustainable retail research, circular economy adoption, data analytics, and agribusiness strategy.">
+    <meta name="keywords"
+        content="Agribusiness strategy, Sustainable retail research, Circular economy adoption, Retail analytics, Upcycled food market research, Data-driven decision making">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- OVERRIDES REQUESTED BY USER -->
+    <style>
+        /* FIX 2 — FORCE DARK NAVY COLORS */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box !important;
+        }
+
+        html,
+        body {
+            background-color: #0a0f1e !important;
+            color: #e8edf2 !important;
+            font-family: 'Inter', sans-serif !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Playfair Display', serif !important;
+            color: #ffffff !important;
+        }
+
+        p,
+        li,
+        span,
+        label {
+            color: #c9d6df !important;
+        }
+
+        a {
+            color: #4fc3f7 !important;
+            text-decoration: none !important;
+        }
+
+        a:hover {
+            color: #ffffff !important;
+        }
+
+        section,
+        .section,
+        main,
+        article,
+        aside,
+        footer,
+        header {
+            background-color: #0a0f1e !important;
+        }
+
+        #about,
+        #education,
+        #publications,
+        #contact,
+        #certs {
+            background-color: #0d1b2a !important;
+        }
+
+        .card,
+        .cert-card,
+        .project-card,
+        .pub-card,
+        [class*="card"],
+        [class*="item"],
+        [class*="entry"] {
+            background: rgba(255, 255, 255, 0.02) !important;
+            border: 1px solid rgba(79, 195, 247, 0.15) !important;
+            border-radius: 12px !important;
+            padding: 28px !important;
+            transition: all 0.35s ease !important;
+        }
+
+        .card:hover,
+        [class*="card"]:hover {
+            border-color: rgba(79, 195, 247, 0.4) !important;
+            transform: translateY(-5px) !important;
+            box-shadow: 0 24px 48px rgba(0, 0, 0, 0.4) !important;
+            background: rgba(79, 195, 247, 0.04) !important;
+        }
+
+        nav,
+        .navbar,
+        header nav {
+            background: transparent !important;
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            width: 100% !important;
+            z-index: 9999 !important;
+        }
+
+        nav.scrolled {
+            background: rgba(10, 15, 30, 0.92) !important;
+            backdrop-filter: blur(12px) !important;
+            border-bottom: 1px solid rgba(79, 195, 247, 0.1) !important;
+        }
+
+        nav a,
+        .nav-link {
+            color: rgba(255, 255, 255, 0.65) !important;
+            font-size: 0.78rem !important;
+            letter-spacing: 0.12em !important;
+            text-transform: uppercase !important;
+        }
+
+        nav a:hover {
+            color: #4fc3f7 !important;
+        }
+
+        h2 {
+            border-left: 3px solid #4fc3f7 !important;
+            padding-left: 16px !important;
+        }
+
+        [class*="skill"],
+        [class*="tag"],
+        [class*="badge"] {
+            background: rgba(79, 195, 247, 0.06) !important;
+            border: 1px solid rgba(79, 195, 247, 0.2) !important;
+            color: #c9d6df !important;
+            border-radius: 999px !important;
+            padding: 6px 14px !important;
+            margin: 4px !important;
+            display: inline-block !important;
+            font-size: 0.85rem !important;
+        }
+
+        [class*="timeline"] {
+            border-left: 2px solid rgba(79, 195, 247, 0.25) !important;
+            padding-left: 28px !important;
+        }
+
+        footer {
+            background: #060a12 !important;
+            color: rgba(255, 255, 255, 0.35) !important;
+            text-align: center !important;
+            padding: 36px 20px !important;
+            border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+        }
+
+        ::-webkit-scrollbar {
+            width: 4px !important;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0a0f1e !important;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #4fc3f7 !important;
+            border-radius: 2px !important;
+        }
+
+        /* FIX 3 — CONTACT ICONS STYLES */
+        .contact-link-fixed {
+            display: inline-flex !important;
+            align-items: center !important;
+            background: rgba(255, 255, 255, 0.03) !important;
+            border: 1px solid rgba(79, 195, 247, 0.2) !important;
+            border-radius: 8px !important;
+            padding: 16px 28px !important;
+            margin: 8px !important;
+            color: #e8edf2 !important;
+            transition: all 0.3s ease !important;
+            text-decoration: none !important;
+        }
+
+        .contact-link-fixed:hover {
+            border-color: rgba(79, 195, 247, 0.5) !important;
+            background: rgba(79, 195, 247, 0.08) !important;
+            transform: translateY(-3px) !important;
+            color: #ffffff !important;
+        }
+
+        /* FIX 5 — BACK TO TOP BUTTON */
+        #scrollTopBtn {
+            position: fixed !important;
+            bottom: 32px !important;
+            right: 32px !important;
+            width: 44px !important;
+            height: 44px !important;
+            border-radius: 50% !important;
+            background: rgba(79, 195, 247, 0.12) !important;
+            border: 1px solid rgba(79, 195, 247, 0.3) !important;
+            color: #4fc3f7 !important;
+            font-size: 1rem !important;
+            cursor: pointer !important;
+            z-index: 9998 !important;
+            display: none !important;
+            align-items: center !important;
+            justify-content: center !important;
+            transition: all 0.3s ease !important;
+        }
+
+        #scrollTopBtn.show {
+            display: flex !important;
+        }
+
+        /* FIX 6 — HERO BUTTONS */
+        .hero .btn-primary {
+            background: #4fc3f7 !important;
+            color: #0a0f1e !important;
+            padding: 14px 36px !important;
+            border-radius: 4px !important;
+            font-weight: 600 !important;
+            border: none !important;
+            font-size: 0.9rem !important;
+            letter-spacing: 0.08em !important;
+            cursor: pointer !important;
+            transition: all 0.3s ease !important;
+        }
+
+        .hero .btn-secondary {
+            background: transparent !important;
+            color: #e8edf2 !important;
+            padding: 14px 36px !important;
+            border-radius: 4px !important;
+            border: 1px solid rgba(255, 255, 255, 0.25) !important;
+            font-size: 0.9rem !important;
+            letter-spacing: 0.08em !important;
+            cursor: pointer !important;
+            transition: all 0.3s ease !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Main Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">SJ.</a>
+            <div class="hamburger" id="hamburger-icon">
+                <i class="fa-solid fa-bars" style="color:#ffffff; font-size:1.4rem; cursor:pointer;"
+                    id="hamburger-bars"></i>
+                <i class="fa-solid fa-xmark" style="color:#ffffff; font-size:1.4rem; cursor:pointer; display:none;"
+                    id="hamburger-xmark"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#experience">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certs">Certifications</a></li>
+                <li><a href="#extra-curricular">Extra-Curricular</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Overlay for mobile sidebar -->
+    <div class="sidebar-overlay"></div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="hero-badge">MBA Candidate &middot; Agribusiness</span>
+                <h1 class="title">S Jayasuriya</h1>
+                <div class="hero-divider"></div>
+                <p class="subtitle">MBA Agribusiness Strategist | Sustainable Retail Researcher | Data-Driven Decision
+                    Maker</p>
+                <p class="description" style="text-align: justify; text-justify: inter-word;">
+                    MBA candidate in Agribusiness Management specializing in sustainable retail systems and circular
+                    economy adoption. My foundational research explores retailer willingness to stock upcycled food
+                    products, generating actionable insights for the food ecosystem. I blend strategic thinking, data
+                    analytics, and sustainability principles to solve complex agribusiness challenges.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <a href="#experience" class="btn btn-secondary">View Experience</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/s-jayasuriya" target="_blank" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:jayasuriya.india@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Keep layout scaffold for other sections -->
+        <section id="about" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Profile Summary</h2>
+                <div class="about-grid">
+                    <div class="about-text animate-on-scroll" style="text-align: justify; text-justify: inter-word;">
+                        <p>I am a strategy-driven MBA candidate in Agribusiness Management at Tamil Nadu Agricultural
+                            University, dedicated to advancing sustainable retail systems and circular economy
+                            practices. I specialize in bridging the gap between innovative agribusiness models and
+                            practical retail adoption by leveraging data-centric methodologies.</p>
+
+                        <p style="margin-top: 1rem;">My analytical approach centers on transforming abstract consumer
+                            and retailer behaviors into concrete strategic frameworks. By examining the commercial
+                            viability of sustainable food innovations, I provide actionable insights that help
+                            enterprises optimize their market entry and scale operations effectively.</p>
+
+                        <p style="margin-top: 1rem;">Equipped with advanced proficiency in <strong>Power BI, SPSS, and
+                                Excel</strong>, I translate complex datasets into decision-ready intelligence. I am
+                            driven by the challenge of designing resilient, impact-oriented supply chains and am seeking
+                            roles in agribusiness consulting, retail strategy, and sustainable innovation where my
+                            analytical rigor can drive measurable growth.</p>
+                    </div>
+                    <div class="about-stats" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div class="stat-card animate-on-scroll">
+                            <i class="fas fa-store"></i>
+                            <h3>Field Research</h3>
+                            <p>50+ Retailers Surveyed</p>
+                        </div>
+                        <div class="stat-card animate-on-scroll">
+                            <i class="fas fa-chart-pie"></i>
+                            <h3>Analytics Tools</h3>
+                            <p>SPSS, Power BI, Excel</p>
+                        </div>
+                        <div class="stat-card animate-on-scroll">
+                            <i class="fas fa-lightbulb"></i>
+                            <h3>Strategy</h3>
+                            <p>Circular Economy Models</p>
+                        </div>
+                        <div class="stat-card animate-on-scroll">
+                            <i class="fas fa-bullseye"></i>
+                            <h3>Marketing</h3>
+                            <p>Targeted Meta Ads</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research" class="section section-light">
+            <div class="section-container">
+                <h2 class="section-title">Academic & Strategic Research</h2>
+
+                <div class="research-container"
+                    style="background: white; padding: 3rem; border-radius: var(--border-radius); box-shadow: 0 10px 30px -5px rgba(0,0,0,0.05); border-top: 4px solid var(--accent-color);">
+                    <h3
+                        style="font-size: 1.5rem; color: var(--primary-color); margin-bottom: 1rem; font-family: var(--font-serif);">
+                        Retailers’ Willingness to Stock Upcycled Food Products in Coimbatore City
+                    </h3>
+                    <p style="color: var(--accent-color); font-weight: 600; margin-bottom: 2rem;">
+                        <i class="fas fa-microscope" style="margin-right: 8px;"></i> Master's Seminar Research
+                    </p>
+
+                    <div
+                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
+                        <div>
+                            <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;"><i class="fas fa-bullseye"
+                                    style="color: var(--accent-color); margin-right: 8px;"></i>Research Objective</h4>
+                            <p style="color: var(--text-light); text-align: justify; line-height: 1.6;">
+                                To evaluate the strategic and operational determinants governing the structural adoption
+                                of circular economy food products in standard retail environments, converting subjective
+                                willingness into actionable S-O-R (Stimulus-Organism-Response) models.
+                            </p>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;"><i class="fas fa-cubes"
+                                    style="color: var(--accent-color); margin-right: 8px;"></i>Key Constructs Studied
+                            </h4>
+                            <p style="color: var(--text-light); line-height: 1.6;">
+                                &bull; Commercial Attractiveness (Profitability & Margin Potential)<br>
+                                &bull; Operational Feasibility (Supply Chain & Shelf Life)<br>
+                                &bull; Perceived Consumer Demand & Value Proposition
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        style="background: var(--bg-light); padding: 2rem; border-radius: var(--border-radius); border-left: 4px solid var(--primary-color);">
+                        <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;"><i
+                                class="fas fa-project-diagram"
+                                style="color: var(--accent-color); margin-right: 8px;"></i>Strategic Implications &
+                            Industry Relevance</h4>
+                        <p style="color: var(--text-light); text-align: justify; line-height: 1.6;">
+                            The findings bridge the critical gap between sustainable food production and actual
+                            commercial retail adoption. By providing hard data on the factors that drive shelf-space
+                            allocation for upcycled goods, the research delivers an immediate, data-backed roadmap for
+                            sustainable food enterprises to structure their B2B pitches, adjust pricing strategies, and
+                            seamlessly integrate into modern retail chains.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Projects -->
+        <section id="experience" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Key Projects & Professional Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Digital Marketing Intern</h3>
+                            <h4>Mindenious Edutech</h4>
+                            <span class="date"><i class="far fa-calendar-alt"></i> Jul 2025 - Sep 2025</span>
+                            <ul class="duties">
+                                <li><strong>Email Campaigns & Lead Nurturing:</strong> Designed and executed targeted
+                                    Mailchimp campaigns for an education provider, significantly increasing open rates
+                                    and student engagement.</li>
+                                <li><strong>Meta Ads & Lead Generation:</strong> Managed end-to-end Meta lead generation
+                                    campaigns, successfully optimizing ad creatives and targeting across Facebook and
+                                    Instagram to reduce cost-per-lead.</li>
+                                <li><strong>Social Media Strategy:</strong> Developed content calendars and engagement
+                                    strategies to boost organic reach, maintaining a consistent brand voice across
+                                    digital platforms.</li>
+                                <li><strong>Performance Analytics:</strong> Monitored campaign metrics and generated
+                                    performance reports to provide data-driven insights for marketing optimization.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Rural Agricultural Work Experience</h3>
+                            <h4>TNAU - Krishnagiri</h4>
+                            <span class="date"><i class="far fa-calendar-alt"></i> Feb 2024 - May 2024</span>
+                            <ul class="duties">
+                                <li><strong>Market Research:</strong> Conducted primary market research by engaging with
+                                    20+ farmers and agripreneurs to analyze customer behavior, agricultural practices,
+                                    and market needs for marketing insights.</li>
+                                <li><strong>Data Analysis:</strong> Collected on-ground customer and market data to
+                                    identify demand trends, pain points, and business opportunities supporting
+                                    data-driven marketing strategies.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications -->
+        <section id="education" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Education & Credentials</h2>
+                <div class="education-grid">
+                    <div class="edu-card animate-on-scroll">
+                        <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3>MBA Agribusiness Management</h3>
+                        <h4>Tamil Nadu Agricultural College, Coimbatore</h4>
+                        <div class="edu-meta">
+                            <span>2024 &mdash; 2026</span>
+                            <span class="highlight-badge">OGPA: 8.40</span>
+                        </div>
+                    </div>
+                    <div class="edu-card animate-on-scroll">
+                        <div class="edu-icon"><i class="fas fa-university"></i></div>
+                        <h3>B.Sc. (Hons) Agriculture</h3>
+                        <h4>Agricultural College and Research Institute, Vazhavachanur</h4>
+                        <div class="edu-meta">
+                            <span>2020 &mdash; 2024</span>
+                            <span class="highlight-badge">OGPA: 8.33</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 id="certs" class="subsection-title"
+                    style="margin-top: 4rem; text-align: center; font-family: var(--font-serif); color: var(--primary-color);">
+                    Certifications & Training</h3>
+                <div class="cert-grid">
+                    <!-- Linked Certificates -->
+                    <a href="assets/pdfs/DigitalMarketing_Internship.pdf" target="_blank"
+                        class="cert-item animate-on-scroll" title="Click to open PDF Certificate">
+                        <i class="fas fa-file-pdf"></i>
+                        <div>
+                            <strong>Digital Marketing Internship</strong><br>Mindenious Edutech (07/2025 - 09/2025)
+                        </div>
+                    </a>
+                    <a href="assets/pdfs/DigitalMarketing_Training.pdf" target="_blank"
+                        class="cert-item animate-on-scroll" title="Click to open PDF Certificate">
+                        <i class="fas fa-file-pdf"></i>
+                        <div>
+                            <strong>Digital Marketing Training</strong><br>Certification
+                        </div>
+                    </a>
+                    <a href="assets/pdfs/McKinsey.orgForward.pdf" target="_blank" class="cert-item animate-on-scroll"
+                        title="Click to open PDF Certificate">
+                        <i class="fas fa-file-pdf"></i>
+                        <div>
+                            <strong>Forward Program</strong><br>McKinsey & Company
+                        </div>
+                    </a>
+
+                    <!-- Unlinked Certificates -->
+                    <a href="assets/pdfs/Investment_Banking_Forage.pdf" target="_blank"
+                        class="cert-item animate-on-scroll" title="Click to open PDF Certificate">
+                        <i class="fas fa-file-pdf"></i>
+                        <div>
+                            <strong>Investment Banking Job Simulation</strong><br>Forage (Nov 2025)
+                        </div>
+                    </a>
+                    <a href="assets/pdfs/Understanding_LLMs_CodeSignal.pdf" target="_blank"
+                        class="cert-item animate-on-scroll" title="Click to open PDF Certificate">
+                        <i class="fas fa-file-pdf"></i>
+                        <div>
+                            <strong>Understanding LLMs and Prompting Techniques</strong><br>CodeSignal (Nov 2025)
+                        </div>
+                    </a>
+                    <a href="assets/pdfs/ChatGPT_MSOffice_SkillNation.pdf" target="_blank"
+                        class="cert-item animate-on-scroll" title="Click to open PDF Certificate">
+                        <i class="fas fa-file-pdf"></i>
+                        <div>
+                            <strong>ChatGPT and AI in MS Office</strong><br>Skill Nation (May 2025)
+                        </div>
+                    </a>
+                    <a href="assets/pdfs/PowerBI_OfficeMaster.pdf" target="_blank" class="cert-item animate-on-scroll"
+                        title="Click to open PDF Certificate">
+                        <i class="fas fa-file-pdf"></i>
+                        <div>
+                            <strong>PowerBI workshop</strong><br>Office master (May 2025)
+                        </div>
+                    </a>
+                    <div class="cert-item cursor-default">
+                        <i class="fas fa-certificate" style="color: var(--text-light);"></i>
+                        <div>
+                            <strong>Skill Development Course on Communication</strong><br>T.I.M.E, Trichy (Jun 2021)
+                        </div>
+                    </div>
+                </div>
+
+                <h3 id="extra-curricular" class="subsection-title"
+                    style="margin-top: 4rem; text-align: center; font-family: var(--font-serif); color: var(--primary-color);">
+                    Extra-Curricular Activities & Leadership
+                </h3>
+                <div class="timeline" style="margin-top: 2rem;">
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Social Media Club Member</h3>
+                            <h4>TNAU</h4>
+                            <span class="date"><i class="far fa-calendar-alt"></i> Nov 2025 - Present</span>
+                            <ul class="duties">
+                                <li>Present Content Strategy & Execution</li>
+                                <li>Professional Networking</li>
+                                <li>Digital Event Marketing</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Agri-Horti Society Head</h3>
+                            <h4>AC & RI, Vazhavachanur</h4>
+                            <span class="date"><i class="far fa-calendar-alt"></i> Mar 2023 - Sep 2024</span>
+                            <ul class="duties">
+                                <li>Event & Program Management</li>
+                                <li>Strategic Planning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 id="publications" class="section-title" style="margin-top: 5rem;">
+                    Publications & Research
+                </h2>
+
+                <div class="publications-list"
+                    style="margin-top: 2rem; display: flex; flex-direction: column; gap: 2rem;">
+
+                    <!-- Publication 1 -->
+                    <div class="publication-card animate-on-scroll">
+                        <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--primary-color);">Shaping the
+                            Future of Smart Agriculture: Policy Frameworks and the Rise of Agri-Tech Startups</h4>
+                        <p
+                            style="color: var(--accent-color); font-weight: 500; font-size: 0.95rem; margin-bottom: 1rem;">
+                            <i class="fas fa-book-open" style="margin-right: 8px;"></i>AgriGate Magazine &middot; Dec
+                            23, 2025
+                        </p>
+                    </div>
+
+                    <!-- Publication 2 -->
+                    <div class="publication-card animate-on-scroll">
+                        <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--primary-color);">Agroecology
+                            And Economic Sustainability</h4>
+                        <p
+                            style="color: var(--accent-color); font-weight: 500; font-size: 0.95rem; margin-bottom: 1.5rem;">
+                            <i class="fas fa-book-open" style="margin-right: 8px;"></i>Stella International Publication
+                            &middot; Apr 1, 2025
+                        </p>
+                        <p style="color: var(--text-light); line-height: 1.7; font-size: 0.95rem;">
+                            This chapter explores the role of agroecology in promoting economic sustainability in
+                            farming. It highlights key indicators such as profitability, resource efficiency, risk
+                            management, and long-term viability. Agroecology offers solutions like reduced input costs,
+                            better market access, and resilience through diversified farming. The chapter also discusses
+                            supportive policies, technological innovations, and challenges in adoption. Ultimately, it
+                            emphasizes that integrating traditional practices with modern tools can create sustainable,
+                            profitable, and resilient agricultural systems for the future.
+                        </p>
+                    </div>
+
+                    <!-- Publication 3 -->
+                    <div class="publication-card animate-on-scroll">
+                        <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--primary-color);">Powdery
+                            Mildew Infection in Wild Poinsettia (Euphorbia heterophylla Linn.)</h4>
+                        <p
+                            style="color: var(--accent-color); font-weight: 500; font-size: 0.95rem; margin-bottom: 1.5rem;">
+                            <i class="fas fa-book-open" style="margin-right: 8px;"></i>Greenaria &ndash; An Agricultural
+                            Monthly e-Magazine &middot; Oct 25, 2024
+                        </p>
+                        <p style="color: var(--text-light); line-height: 1.7; font-size: 0.95rem;">
+                            This study focuses on the identification and ecological impact of powdery mildew infection
+                            in Euphorbia heterophylla, a common weed in soybean, bean, and corn fields. The infection
+                            was first observed in November 2023 at the Agricultural College and Research Institute,
+                            Vazhavachanur. Morphological and molecular tools were used to confirm the pathogen identity.
+                            The study also examined environmental factors such as temperature, humidity, and plant
+                            density influencing disease development. Curious how a common weed can reveal big lessons in
+                            plant health? Read the article to learn more about powdery mildew in wild poinsettia.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section section-light">
+            <div class="section-container">
+                <h2 class="section-title">Core Competencies</h2>
+                <div class="skills-container">
+                    <div class="skill-category animate-on-scroll">
+                        <h3>Technical Skills</h3>
+                        <div class="skill-tags">
+                            <span>Microsoft Power BI</span>
+                            <span>Advanced MS Excel</span>
+                            <span>Tally Prime 6.0</span>
+                            <span>Google Analytics</span>
+                            <span>Email Marketing</span>
+                            <span>Prompt Engineering</span>
+                        </div>
+                    </div>
+                    <div class="skill-category animate-on-scroll">
+                        <h3>Marketing Skills</h3>
+                        <div class="skill-tags">
+                            <span>Social Media Advertising</span>
+                            <span>Meta Ads Manager</span>
+                            <span>Market Research</span>
+                            <span>Event Management</span>
+                        </div>
+                    </div>
+                    <div class="skill-category animate-on-scroll">
+                        <h3>Business & Professional</h3>
+                        <div class="skill-tags">
+                            <span>Project Coordination</span>
+                            <span>Presentation Skills</span>
+                        </div>
+                    </div>
+                    <div class="skill-category animate-on-scroll">
+                        <h3>Languages</h3>
+                        <div class="skill-tags">
+                            <span>English</span>
+                            <span>Tamil</span>
+                            <span>Hindi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section section-light">
+            <div class="section-container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p
+                    style="text-align: center; color: var(--text-light); margin-bottom: 3rem; max-width: 800px; margin-left: auto; margin-right: auto; font-size: 1.1rem; line-height: 1.6;">
+                    <strong>Open to research collaborations, consulting opportunities, and strategic roles in
+                        sustainable retail and agribusiness innovation.</strong>
+                </p>
+                <div class="contact-grid" style="display: flex; justify-content: center; flex-wrap: wrap;">
+                    <a href="mailto:jayasuriya.india@gmail.com" class="contact-link-fixed">
+                        <i class="fa-regular fa-envelope"
+                            style="color:#4fc3f7; margin-right:10px; font-size:1.1rem;"></i> Email
+                    </a>
+                    <a href="https://www.linkedin.com/in/s-jayasuriya" target="_blank" class="contact-link-fixed">
+                        <i class="fa-brands fa-linkedin"
+                            style="color:#4fc3f7; margin-right:10px; font-size:1.1rem;"></i> LinkedIn
+                    </a>
+                    <a href="assets/pdfs/S_Jayasuriya_Resume.pdf" target="_blank" class="contact-link-fixed">
+                        <i class="fa-solid fa-file-arrow-down"
+                            style="color:#4fc3f7; margin-right:10px; font-size:1.1rem;"></i> Download CV
+                    </a>
+                </div>
+            </div>
+    </main>
+
+    <!-- Scroll to Top Button -->
+    <a href="#home" class="scroll-to-top" id="scrollTopBtn" title="Back to Top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <h2>S Jayasuriya</h2>
+                <p>MBA Agribusiness Management</p>
+                <p>Chennai, Tamil Nadu, India</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 S Jayasuriya. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
